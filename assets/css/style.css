@@ -1,0 +1,17 @@
+/* Sidebar active state */
+.sidebar .nav-link.active {
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Card stats */
+.card-stat h3 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-stat p {
+    font-size: 1rem;
+    margin: 0;
+}
